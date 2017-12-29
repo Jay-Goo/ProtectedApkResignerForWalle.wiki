@@ -25,4 +25,6 @@
 ### 2、`python ApkResigner.py` not found
 脚本需要python环境，目前兼容2.x和3.x，请确保电脑上正确安装python环境，并正确配置环境变量，可以通过命令`python --version`检验
 
+### 3、打包报错，无法打出渠道包
+请确保符合以下条件[Run Attentions](https://github.com/Jay-Goo/ProtectedApkResignerForWalle/wiki/Run-Attentions)
 
